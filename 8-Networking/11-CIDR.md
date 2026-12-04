@@ -19,4 +19,4 @@ An IP address has two parts:
 
 -  The host address is a series of numbers indicating the host or individual device identifier on the network
 
-![Network-Host-IPv4](network-host.png)
+![Network-Host-IPv4](../assets/network-host.png)
