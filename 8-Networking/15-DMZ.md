@@ -93,5 +93,3 @@ Organizations can also fine-tune security controls for various network segments.
 - **Hybrid cloud (like Azure):** A DMZ can sit between on-premises networks, VPNs, and cloud virtual networks to control and audit traffic.
 
 - **IoT and OT security:** Smart factory and industrial systems (OT) often lack strong built-in cyber defenses, so DMZ segmentation helps protect critical machinery and data using layered models like the Purdue Model.
-
----
