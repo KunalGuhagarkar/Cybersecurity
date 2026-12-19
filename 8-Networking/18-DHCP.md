@@ -39,10 +39,7 @@ The network administrator establishes DHCP servers that maintain TCP/IP configur
 
 - The lease duration, or the length of time for which the IP address can be used before a lease renewal is required.
 
-![[/assets/Pasted image 20261219120201.png]]
-
-
-![[Pasted image 20261219120201.png]]
+[Flow-image-dhcp](../assets/Pasted image 20261219120201.png)
 
 A DHCP-enabled client, upon accepting a lease offer, receives:
 
