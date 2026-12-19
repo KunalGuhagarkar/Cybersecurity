@@ -6,8 +6,7 @@
 
 
 ## What is DHCP? (Dynamic Host Configuration Protocol)
-
-![[Pasted image 20261219114258.png]]
+![dhcp-server](../assets/Pasted%20image%2020261219114258.png)
 
 
 The Dynamic Host Configuration Protocol (DHCP) is a network management protocol used to automatically assign IP addresses and other network configuration details, such as subnet masks, default gateways, and DNS servers, to devices on a network. 
@@ -48,7 +47,7 @@ A DHCP-enabled client, upon accepting a lease offer, receives:
 
 - Requested DHCP options, which are additional parameters that a DHCP server is configured to assign to clients. Some examples of DHCP options are Router (default gateway), DNS Servers, and DNS Domain Name.
 
-![[Pasted image 20261219131449.png]]
+![dhcp-req-res](../assets/Pasted%20image%2020261219131449.png)
 
 ## Benefits of DHCP Server
 
