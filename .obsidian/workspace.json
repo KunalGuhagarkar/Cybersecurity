@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4f852f1bfe6c9ece",
+        "id": "0f11d4a8133b68f7",
         "type": "tabs",
         "children": [
           {
-            "id": "ece06b88a63f9d67",
+            "id": "9f6681bf8cebe828",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -188,12 +188,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "f27d5be25c6398a0",
+  "active": "9f6681bf8cebe828",
   "lastOpenFiles": [
+    "assets/Pasted.md",
+    "8-Networking/18-DHCP.md",
     "assets/Pasted image 20261219114258.png",
     "assets/Pasted image 20261219120201.png",
     "assets/Pasted image 20261219131449.png",
-    "8-Networking/18-DHCP.md",
     "Untitled"
   ]
 }
