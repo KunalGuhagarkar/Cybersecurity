@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8-Networking/20-NAT.md",
+                "file": "8-Networking/21-IP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20-NAT"
+              "title": "21-IP"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8-Networking/20-NAT.md",
+                "file": "8-Networking/21-IP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "8-Networking/20-NAT.md",
+                "file": "8-Networking/21-IP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "8-Networking/20-NAT.md",
+                "file": "8-Networking/21-IP.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,8 +190,11 @@
   },
   "active": "9f6681bf8cebe828",
   "lastOpenFiles": [
-    "8-Networking/19-DNS.md",
     "8-Networking/20-NAT.md",
+    "8-Networking/21-IP.md",
+    "assets/Pasted image 20261220105314.png",
+    "8-Networking/3-Common Protocols.md",
+    "8-Networking/19-DNS.md",
     "assets/Pasted image 20261219192732.png",
     "8-Networking/16-ARP.md",
     "8-Networking/17-VM.md",
