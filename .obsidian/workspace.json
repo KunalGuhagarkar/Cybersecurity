@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8-Networking/22-Router.md",
+                "file": "8-Networking/24-VPN.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "22-Router"
+              "title": "24-VPN"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8-Networking/22-Router.md",
+                "file": "8-Networking/24-VPN.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "8-Networking/22-Router.md",
+                "file": "8-Networking/24-VPN.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "8-Networking/22-Router.md",
+                "file": "8-Networking/24-VPN.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,6 +190,10 @@
   },
   "active": "9f6681bf8cebe828",
   "lastOpenFiles": [
+    "8-Networking/23-Switch.md",
+    "8-Networking/22-Router.md",
+    "8-Networking/24-VPN.md",
+    "Pasted image 20261226125419.png",
     "8-Networking/2-Protocols/3-ssh.md",
     "8-Networking/19-DNS.md",
     "HW.pdf",
@@ -199,7 +203,6 @@
     "assets/Pasted image 20261221233158.png",
     "assets/Pasted image 20261221192318.png",
     "assets/Pasted image 20261221192254.png",
-    "8-Networking/22-Router.md",
     "8-Networking/2-Protocols",
     "12-21-Dec-2026.pdf",
     "8-Networking/21-IP.md",
