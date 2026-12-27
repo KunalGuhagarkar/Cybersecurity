@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8-Networking/24-VPN.md",
+                "file": "8-Networking/16-ARP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "24-VPN"
+              "title": "16-ARP"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8-Networking/24-VPN.md",
+                "file": "8-Networking/16-ARP.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "8-Networking/24-VPN.md",
+                "file": "8-Networking/16-ARP.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "8-Networking/24-VPN.md",
+                "file": "8-Networking/16-ARP.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +190,13 @@
   },
   "active": "9f6681bf8cebe828",
   "lastOpenFiles": [
+    "8-Networking/27-WAN.md",
+    "Pasted image 20261227135216.png",
+    "8-Networking/26-LAN.md",
+    "8-Networking/25-MAN.md",
+    "8-Networking/24-VPN.md",
     "8-Networking/23-Switch.md",
     "8-Networking/22-Router.md",
-    "8-Networking/24-VPN.md",
     "Pasted image 20261226125419.png",
     "8-Networking/2-Protocols/3-ssh.md",
     "8-Networking/19-DNS.md",
